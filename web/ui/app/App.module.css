@@ -1,0 +1,164 @@
+.container {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-mono);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 20px;
+  gap: 18px;
+  min-height: 320px;
+}
+
+.brand {
+  color: var(--color-text-muted);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  color: var(--color-text-muted);
+  font-size: 13px;
+}
+
+.idle,
+.matching {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding-top: 16px;
+}
+
+.thanks {
+  color: var(--color-green);
+  font-size: 12px;
+  background: rgba(74, 222, 128, 0.1);
+  border: 1px solid var(--color-green);
+  border-radius: 4px;
+  padding: 6px 10px;
+}
+
+.button {
+  font-family: var(--font-mono);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: opacity 0.15s ease, transform 0.05s ease;
+  padding: 10px 18px;
+  font-size: 14px;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.button:not(:disabled):active {
+  transform: scale(0.98);
+}
+
+.primaryButton {
+  composes: button;
+  background: var(--color-pink);
+  color: var(--color-bg-dark);
+  font-weight: bold;
+}
+
+.secondaryButton {
+  composes: button;
+  background: transparent;
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border);
+}
+
+.spinner {
+  width: 28px;
+  height: 28px;
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-pink);
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.callPhase {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  width: 100%;
+  max-width: 720px;
+}
+
+.video {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background: black;
+}
+
+.leaveButton {
+  composes: button;
+  background: var(--color-pink);
+  color: var(--color-bg-dark);
+  font-weight: bold;
+  align-self: center;
+}
+
+.feedbackForm {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  max-width: 480px;
+  padding-top: 8px;
+}
+
+.title {
+  color: var(--color-text);
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fieldLabel {
+  color: var(--color-text-muted);
+  font-size: 12px;
+}
+
+.textarea {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  background: var(--color-bg-dark);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  padding: 8px 10px;
+  color: var(--color-text);
+  resize: vertical;
+  min-height: 48px;
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: var(--color-pink);
+}
+
+.loading {
+  color: var(--color-text-muted);
+  font-size: 12px;
+  padding: 20px;
+}
